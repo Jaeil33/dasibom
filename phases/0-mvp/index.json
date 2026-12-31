@@ -61,7 +61,10 @@
     {
       "step": 7,
       "name": "diagnosis-flow",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-12-31T11:03:01+0900",
+      "summary": "전체 진단 플로우 통합: src/App.tsx(useReducer 상태머신 idle→recognizing→symptom→diagnosing→result, 전역 상태 라이브러리/라우터 없음; 실제 이미지는 classifyImage→toRecognizedItem, 데모는 recognizeDemo로 모델 로딩 생략; 추론 실패 시 throw 없이 unknown 폴백+안내 메시지로 플로우 유지; '다시 진단하기'→RESTART 초기화; max-w-md·bg-page 헤더 레이아웃); src/components/symptom/ SymptomInput.tsx(getSymptomsForCategory 증상 체크박스+freeText 자유입력+진단하기 트리거, unknown은 자유입력만)·ClarifyingQuestions.tsx(getClarifyingQuestions 질문 옵션 버튼 aria-pressed, 빈배열이면 null; App에서 카테고리 증상목록과 중복되는 main-symptom은 제외). TDD 선행: SymptomInput.test.tsx(6)·ClarifyingQuestions.test.tsx(4)·App.test.tsx 데모 E2E 해피패스(recognition 서비스 모킹, MobileNet 비호출). AC: build/lint(에러0)/test(82) 모두 통과.",
+      "completed_at": "2026-12-31T11:09:30+0900"
     }
   ],
   "created_at": "2026-12-31T10:36:06+0900"
