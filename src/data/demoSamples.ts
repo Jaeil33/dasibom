@@ -18,31 +18,35 @@ export const DEMO_CONFIDENCE = 0.95;
 /**
  * 데모 프리셋 목록.
  * `imageUrl` 은 `public/demo/` 에 둔 정적 자산 경로다.
+ * Vite `base`(dev '/', 배포 '/dasibom/')에 맞추기 위해 `import.meta.env.BASE_URL`
+ * 를 접두어로 붙인다. BASE_URL 은 항상 슬래시로 끝나므로 뒤에 바로 이어 쓴다.
  * `presetLabel` 은 ImageNet 라벨 형식으로, 실제 모델 출력과 같은 경로로 매핑된다.
  */
+const BASE = import.meta.env.BASE_URL;
+
 export const demoSamples: DemoSample[] = [
   {
     id: "phone",
     title: "화면이 깨진 스마트폰",
-    imageUrl: "/demo/phone.svg",
+    imageUrl: `${BASE}demo/phone.svg`,
     presetLabel: "cellular telephone, cellular phone",
   },
   {
     id: "chair",
     title: "흔들리는 의자",
-    imageUrl: "/demo/chair.svg",
+    imageUrl: `${BASE}demo/chair.svg`,
     presetLabel: "folding chair",
   },
   {
     id: "fan",
     title: "안 돌아가는 선풍기",
-    imageUrl: "/demo/fan.svg",
+    imageUrl: `${BASE}demo/fan.svg`,
     presetLabel: "electric fan, blower",
   },
   {
     id: "lamp",
     title: "불이 안 들어오는 조명",
-    imageUrl: "/demo/lamp.svg",
+    imageUrl: `${BASE}demo/lamp.svg`,
     presetLabel: "table lamp",
   },
 ];
