@@ -48,7 +48,7 @@
       "status": "completed",
       "started_at": "2026-12-31T10:55:55+0900",
       "summary": "src/components/capture/ 사진 입력 컴포넌트(입력 수집만, 진단·로딩 로직 없음): CaptureInput.tsx(props onImageSelected({element:HTMLImageElement,previewUrl})·onDemoSelected(DemoSample); 카메라 input[type=file accept=image/* capture=environment]·업로드 input[accept=image/*] 숨김+Button 트리거, loadImageFromFile(): URL.createObjectURL 로컬 ObjectURL만 사용·decode()/onload 보장 후 콜백, 네트워크 업로드 없음; demoSamples 썸네일 그리드→onDemoSelected; step4 Button/Card/SectionTitle 재사용, UI_GUIDE 화이트+그린·모바일 터치타깃), ImagePreview.tsx(previewUrl 미리보기+다시 선택), index.ts re-export. TDD: CaptureInput.test.tsx(4) 선행. AC: build/lint(에러0)/test(58) 모두 통과.",
-      "completed_at": "2026-12-31T10:58:30+0900"
+      "completed_at": "2026-12-31T10:59:09+0900"
     },
     {
       "step": 6,
