@@ -37,7 +37,10 @@
     {
       "step": 4,
       "name": "ui-foundation",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-12-31T10:52:34+0900",
+      "summary": "src/components/ui/ 공용 프레젠테이션 컴포넌트(UI_GUIDE 엄수, 화이트+그린, 안티패턴 없음): Button.tsx(variant primary/secondary/text·fullWidth, rounded-xl·min-h-48px·active 우선), Card.tsx(rounded-2xl bg-white border p-5 shadow-sm), ProgressCircle.tsx(SVG 트랙+진행 2겹, stroke-linecap round, dashoffset 0.8s ease-out, 구간색 high≥70 #22C55E/medium≥40 #F59E0B/low #EF4444—PROGRESS_THRESHOLDS 상수·getProgressZone 순수함수, 중앙 value% text-4xl+label), Loading.tsx(animate-spin 스피너+message), Badge.tsx(tone neutral/green/amber/red), SectionTitle.tsx(text-base font-semibold+선택 description); index.ts 전체 re-export. TDD 렌더 테스트: ProgressCircle.test.tsx(7)·Button.test.tsx(5). AC: build/lint(에러0)/test(54) 모두 통과.",
+      "completed_at": "2026-12-31T10:55:00+0900"
     },
     {
       "step": 5,
