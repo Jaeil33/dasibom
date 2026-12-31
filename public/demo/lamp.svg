@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="데모 샘플: 조명">
+  <rect width="320" height="320" fill="#ECFDF3"/>
+  <path d="M120 120 L200 120 L180 70 L140 70 Z" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+  <line x1="160" y1="120" x2="160" y2="225" stroke="#16A34A" stroke-width="5"/>
+  <rect x="125" y="225" width="70" height="12" rx="4" fill="#16A34A"/>
+  <text x="160" y="275" font-family="sans-serif" font-size="22" fill="#15803D" text-anchor="middle">조명</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="데모 샘플: 의자">
+  <rect width="320" height="320" fill="#ECFDF3"/>
+  <rect x="120" y="90" width="80" height="80" rx="6" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+  <line x1="130" y1="170" x2="125" y2="235" stroke="#16A34A" stroke-width="4"/>
+  <line x1="190" y1="170" x2="205" y2="235" stroke="#16A34A" stroke-width="4"/>
+  <text x="160" y="275" font-family="sans-serif" font-size="22" fill="#15803D" text-anchor="middle">의자</text>
+</svg>
