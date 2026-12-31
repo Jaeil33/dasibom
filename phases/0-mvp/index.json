@@ -21,7 +21,10 @@
     {
       "step": 2,
       "name": "rule-engine",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-12-31T10:42:46+0900",
+      "summary": "규칙 기반 진단 엔진(순수 함수, 결정적): src/data/repairRules.ts(SYMPTOMS_BY_CATEGORY·REPAIR_RULES·FALLBACK_RULE·getSymptomsForCategory, 카테고리 smartphone/laptop/headphones/chair/lamp/fan 각 증상 2~4개 + unknown 폴백, KRW 추정치); src/lib/diagnose.ts(diagnose(): 매칭 규칙 합성—repairProbability 평균 후 0~100 clamp, 비용 min/max 합 min<=max, 난이도 최댓값, tools·repairMethod 중복제거, hard||<40%→professional, isEstimate=true, 미지/무매칭 throw 없이 폴백); src/lib/clarify.ts(getClarifyingQuestions(): confidence<0.6 또는 무증상 시 추가질문, 충분하면 빈배열). TDD: diagnose.test.ts(14)·clarify.test.ts(8) 작성 선행. AC: build/lint/test 모두 통과.",
+      "completed_at": "2026-12-31T10:46:40+0900"
     },
     {
       "step": 3,
