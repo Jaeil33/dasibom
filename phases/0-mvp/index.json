@@ -1,0 +1,49 @@
+{
+  "project": "다시봄 (Dasibom)",
+  "phase": "0-mvp",
+  "steps": [
+    {
+      "step": 0,
+      "name": "project-setup",
+      "status": "completed",
+      "started_at": "2026-12-31T10:36:06+0900",
+      "summary": "Vite+React18+TS(strict) 스캐폴드: package.json(dev/build/lint/test), vite.config.ts(vitest jsdom), tsconfig(app/node, strict), index.html, src/{main,App,App.test,setupTests,index.css,vite-env}; Tailwind(tailwind.config.js에 page/brand/repair 색상 토큰 등록, postcss.config.js); ESLint flat config(eslint.config.js); 디렉토리 골격 src/{components,components/ui,types,lib,services,data}(.gitkeep); .gitignore에 dist 추가; npm install로 package-lock.json 생성. AC: build/lint/test 모두 통과."
+    },
+    {
+      "step": 1,
+      "name": "core-types",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "rule-engine",
+      "status": "pending"
+    },
+    {
+      "step": 3,
+      "name": "recognition-service",
+      "status": "pending"
+    },
+    {
+      "step": 4,
+      "name": "ui-foundation",
+      "status": "pending"
+    },
+    {
+      "step": 5,
+      "name": "capture-input",
+      "status": "pending"
+    },
+    {
+      "step": 6,
+      "name": "result-view",
+      "status": "pending"
+    },
+    {
+      "step": 7,
+      "name": "diagnosis-flow",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-12-31T10:36:06+0900"
+}

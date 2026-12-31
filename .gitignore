@@ -1,8 +1,11 @@
 node_modules/
+dist/
+dist-ssr/
 .next/
 out/
 next-env.d.ts
-tsconfig.tsbuildinfo
+*.tsbuildinfo
+*.local
 
 # phase execution outputs
 phases/**/phase*-output.json
